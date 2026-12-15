@@ -52,8 +52,6 @@ nav a {
     margin: 8px;
 }
 
-/* BANNER - DISEÑO PARA MOVILES */
-
 .banner {
     background-color: #C8D4DE;
     padding: 25px;
@@ -95,6 +93,66 @@ nav a {
     height: auto;
 }
 
+.cuenta {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.cuenta h1 {
+    color: #101827;
+    font-size: 26px;
+}
+
+.formulario {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.formulario h2 {
+    color: #2563EB;
+}
+
+.formulario label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+}
+
+.formulario button {
+    width: 100%;
+    background-color: #2563EB;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    font-size: 16px;
+}
+
+.formulario p {
+    margin-top: 20px;
+}
+
+.formulario a {
+    color: #2563EB;
+    text-decoration: none;
+}
+
+.registro {
+    margin-top: 30px;
+}
+
+.registro h2 {
+    color: #2563EB;
+}
 /* TABLETS Y PANTALLAS GRANDES */
 
 @media (min-width: 768px) {
@@ -143,5 +201,15 @@ nav {
 nav img {
     width: 35px;
     height: 35px;
+}
+
+.cuenta {
+    width: 60%;
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.cuenta h1 {
+    font-size: 32px;
 }
 }
