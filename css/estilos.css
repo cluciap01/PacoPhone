@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F3F5F8;
+    color: #101827;
+    font-family: Arial;
+}
+
+/* CABECERA - DISEÑO PARA MOVILES */
+
+header {
+    background-color: #101827;
+    color: white;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+}
+
+.logo h1 {
+    color: #3B82F6;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav img {
+    width: 30px;
+    height: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+/* BANNER - DISEÑO PARA MOVILES */
+
+.banner {
+    background-color: #C8D4DE;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.texto-banner {
+    width: 100%;
+}
+
+.texto-banner h2 {
+    font-size: 30px;
+}
+
+.texto-banner p {
+    font-size: 18px;
+}
+
+.texto-banner a {
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 20px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.imagen-banner {
+    width: 100%;
+}
+
+.imagen-banner img {
+    width: 75%;
+    max-width: 280px;
+    height: auto;
+}
+
+/* TABLETS Y PANTALLAS GRANDES */
+
+@media (min-width: 768px) {
+
+header {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+nav {
+    flex-direction: row;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+}
+
+.banner {
+    flex-direction: row;
+    text-align: left;
+}
+
+.texto-banner {
+    width: 60%;
+}
+
+.texto-banner h2 {
+    font-size: 36px;
+}
+
+.texto-banner p {
+    font-size: 21px;
+}
+
+.imagen-banner {
+    width: 40%;
+}
+
+.imagen-banner img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+nav img {
+    width: 35px;
+    height: 35px;
+}
+}
